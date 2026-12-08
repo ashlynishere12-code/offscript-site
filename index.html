@@ -336,6 +336,53 @@ explore manufacturing opportunities.
 </div>
 </div>
 </section>
+
+<section class="section">
+<h2>Request Manufacturing</h2>
+
+<p>Ready to turn your design into actual products? Tell us what you need.</p>
+
+<form class="form"
+action="https://formsubmit.co/YOUR-EMAIL-HERE"
+method="POST"
+enctype="multipart/form-data">
+
+<input type="hidden" name="_subject" value="OFFSCRIPT Manufacturing Request">
+
+<input type="text" name="name" placeholder="Your name" required>
+
+<input type="email" name="email" placeholder="Your email" required>
+
+<select name="clothing" required>
+<option value="">Select clothing type</option>
+<option>Hoodies</option>
+<option>T-Shirts</option>
+<option>Pants</option>
+<option>Jackets</option>
+<option>Shorts</option>
+<option>Other</option>
+</select>
+
+<input type="number" name="quantity" placeholder="How many pieces?" min="1" required>
+
+<select name="material">
+<option value="">Preferred material</option>
+<option>Cotton</option>
+<option>Polyester</option>
+<option>Cotton blend</option>
+<option>Not sure yet</option>
+</select>
+
+<label>Upload your design:</label>
+<input type="file" name="attachment" accept="image/*">
+
+<textarea name="details" placeholder="Additional details about your project..."></textarea>
+
+<button class="button dark" type="submit">REQUEST A QUOTE →</button>
+
+</form>
+</section>
+
 </div>
 
 <!-- BRAND -->
