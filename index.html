@@ -3,16 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="OFFSCRIPT turns clothing ideas into real products through design development, manufacturer sourcing, and sample production.">
-<title>OFFSCRIPT — From Idea to Reality</title>
+<title>OFFSCRIPT — Your Idea. Made Real.</title>
 
 <style>
 :root {
-  --ink:#171715;
-  --paper:#f3f0e9;
-  --muted:#77746d;
-  --acid:#d7ff55;
-  --line:rgba(23,23,21,.18);
+  --black:#151513;
+  --cream:#f2efe8;
+  --lime:#d8ff50;
+  --gray:#85847d;
 }
 
 * {box-sizing:border-box;}
@@ -21,8 +19,8 @@ html {scroll-behavior:smooth;}
 
 body {
   margin:0;
-  background:var(--paper);
-  color:var(--ink);
+  background:var(--cream);
+  color:var(--black);
   font-family:Arial,Helvetica,sans-serif;
 }
 
@@ -32,101 +30,104 @@ a {
 }
 
 .topbar {
+  height:78px;
+  padding:0 6%;
   display:flex;
-  justify-content:space-between;
   align-items:center;
-  padding:22px 5vw;
-  border-bottom:1px solid var(--line);
+  justify-content:space-between;
+  border-bottom:1px solid #d5d1c8;
   position:sticky;
   top:0;
-  z-index:10;
-  background:rgba(243,240,233,.96);
+  background:rgba(242,239,232,.96);
+  z-index:20;
 }
 
 .logo {
-  font-size:1.35rem;
-  font-weight:900;
-  letter-spacing:.15em;
+  font-size:25px;
+  font-weight:1000;
+  letter-spacing:-1px;
 }
 
-.logo span {color:#999;}
+.logo span {color:#929188;}
 
 nav {
   display:flex;
-  gap:25px;
   align-items:center;
-  font-size:.7rem;
+  gap:30px;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1.5px;
   text-transform:uppercase;
-  letter-spacing:.12em;
 }
 
 .nav-button {
-  background:var(--ink);
-  color:var(--paper);
-  padding:13px 17px;
+  background:var(--black);
+  color:white;
+  padding:15px 20px;
 }
 
 .hero {
-  min-height:650px;
-  padding:100px 5vw;
+  padding:85px 6% 65px;
   display:grid;
   grid-template-columns:1.1fr .9fr;
-  gap:5vw;
+  gap:35px;
   align-items:center;
 }
 
-.eyebrow {
-  font-size:.7rem;
+.label {
+  font-size:11px;
   font-weight:bold;
-  letter-spacing:.2em;
+  letter-spacing:3px;
   text-transform:uppercase;
 }
 
 h1 {
-  font-size:clamp(4rem,10vw,9rem);
-  line-height:.82;
-  letter-spacing:-.09em;
-  margin:30px 0;
+  font-size:clamp(75px,11vw,155px);
+  line-height:.77;
+  letter-spacing:-.105em;
+  margin:35px 0;
+  font-weight:1000;
 }
 
-h1 em {
+h1 span {
   color:transparent;
-  -webkit-text-stroke:1.5px var(--ink);
-  font-style:normal;
+  -webkit-text-stroke:2px var(--black);
 }
 
-.hero-copy {
-  max-width:480px;
-  color:#626058;
+.hero-text {
+  max-width:430px;
+  color:#66645e;
+  font-size:16px;
   line-height:1.8;
-  font-size:1.05rem;
 }
 
 .button {
   display:inline-block;
+  background:var(--black);
+  color:white;
+  padding:19px 25px;
   margin-top:25px;
-  padding:17px 22px;
-  background:var(--ink);
-  color:var(--paper);
-  font-size:.75rem;
+  font-size:11px;
   font-weight:bold;
-  letter-spacing:.12em;
+  letter-spacing:2px;
   text-transform:uppercase;
 }
 
-.button:hover {background:#444;}
-
-.hero-art {
-  background:#22221f;
-  min-height:460px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  position:relative;
-  overflow:hidden;
+.button:hover {
+  background:#444;
 }
 
-.hero-art:before {
+.hero-visual {
+  height:520px;
+  background:#20201e;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-visual:before {
   content:"";
   position:absolute;
   width:75%;
@@ -135,176 +136,242 @@ h1 em {
   transform:rotate(35deg);
 }
 
-.hero-art div {
-  color:var(--acid);
-  font-size:clamp(3rem,6vw,6rem);
-  font-weight:900;
-  line-height:.85;
-  letter-spacing:-.09em;
+.hero-visual:after {
+  content:"";
+  position:absolute;
+  width:55%;
+  height:95%;
+  border:1px solid #777;
+  transform:rotate(-30deg);
+}
+
+.hero-visual h2 {
+  color:var(--lime);
+  font-size:clamp(50px,7vw,95px);
+  line-height:.8;
+  letter-spacing:-8px;
   text-align:center;
-  z-index:1;
+  z-index:2;
   transform:rotate(-8deg);
 }
 
-.ticker {
-  background:var(--acid);
-  padding:19px;
-  text-align:center;
-  font-size:.75rem;
-  font-weight:900;
-  letter-spacing:.17em;
+.visual-caption {
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  color:white;
+  font-size:10px;
+  letter-spacing:2px;
 }
 
-section {padding:100px 5vw;}
+.marquee {
+  background:var(--lime);
+  padding:20px 10px;
+  text-align:center;
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:3px;
+}
 
-.section-title {
-  font-size:clamp(3rem,6vw,6rem);
-  line-height:.9;
-  letter-spacing:-.08em;
-  margin:20px 0 35px;
+.section {
+  padding:110px 6%;
+}
+
+.section-heading {
+  font-size:clamp(45px,7vw,90px);
+  line-height:.85;
+  letter-spacing:-7px;
+  margin:20px 0;
 }
 
 .intro {
-  max-width:650px;
-  color:var(--muted);
+  max-width:520px;
+  color:var(--gray);
   line-height:1.8;
+  font-size:15px;
 }
 
 .services {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:25px;
+  gap:18px;
   margin-top:55px;
 }
 
-.card {
-  border-top:1px solid var(--line);
-  padding:25px 10px 20px 0;
+.service {
+  background:#e7e3da;
+  padding:30px;
+  min-height:280px;
+  border-top:3px solid var(--black);
 }
 
-.card-number {
-  font-size:.7rem;
-  color:var(--muted);
-  letter-spacing:.15em;
+.service:nth-child(2) {
+  background:var(--black);
+  color:white;
+  border-color:var(--lime);
 }
 
-.card h3 {
-  font-size:1.8rem;
-  letter-spacing:-.06em;
-  margin-top:45px;
+.service:nth-child(2) p {
+  color:#aaa;
 }
 
-.card p {
-  color:#66635c;
-  line-height:1.7;
+.service-number {
+  font-size:11px;
+  letter-spacing:2px;
 }
 
-.dark-section {
-  background:var(--ink);
-  color:var(--paper);
+.service h3 {
+  font-size:29px;
+  letter-spacing:-1.5px;
+  margin-top:65px;
 }
 
-.dark-section .section-title {color:var(--acid);}
+.service p {
+  font-size:14px;
+  line-height:1.8;
+  color:#77746d;
+}
 
-.dark-section .intro {color:#c3c0b8;}
+.process-section {
+  background:var(--black);
+  color:white;
+}
 
-.process {
+.process-section .section-heading {
+  color:var(--lime);
+}
+
+.process-grid {
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:22px;
-  margin-top:55px;
+  gap:25px;
+  margin-top:60px;
 }
 
-.process-item {
+.process-card {
   border-top:1px solid #555;
   padding-top:20px;
 }
 
-.process-item h3 {
-  font-size:1.2rem;
+.process-card span {
+  color:var(--lime);
+  font-size:12px;
+  letter-spacing:2px;
+}
+
+.process-card h3 {
+  font-size:21px;
   margin-top:35px;
 }
 
-.process-item p {
-  color:#aaa79e;
+.process-card p {
+  color:#aaa;
   line-height:1.7;
-  font-size:.9rem;
+  font-size:13px;
 }
 
-.sample-section {
-  background:var(--acid);
-}
-
-.sample-box {
+.visual-story {
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:50px;
-  align-items:center;
+  gap:20px;
 }
 
-.sample-box h2 {
-  font-size:clamp(3rem,6vw,6rem);
-  line-height:.9;
-  letter-spacing:-.08em;
+.story-card {
+  min-height:380px;
+  padding:35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
 }
 
-.sample-box p {
-  line-height:1.8;
-  max-width:500px;
+.story-card:first-child {
+  background:#d8d4cb;
+}
+
+.story-card:last-child {
+  background:var(--lime);
+}
+
+.story-card h3 {
+  font-size:clamp(40px,5vw,70px);
+  line-height:.85;
+  letter-spacing:-5px;
+  margin:0;
+}
+
+.story-card p {
+  max-width:350px;
+  line-height:1.7;
+  font-size:14px;
+}
+
+.story-tag {
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:2px;
 }
 
 .cta {
+  background:var(--lime);
   text-align:center;
-  background:#e8e4dc;
+  padding:110px 6%;
 }
 
 .cta h2 {
-  font-size:clamp(3rem,7vw,7rem);
-  letter-spacing:-.08em;
-  line-height:.9;
+  font-size:clamp(55px,9vw,115px);
+  line-height:.82;
+  letter-spacing:-9px;
+  margin:25px 0;
 }
 
 .cta p {
-  color:var(--muted);
-  max-width:500px;
+  max-width:480px;
   margin:25px auto;
-  line-height:1.7;
+  line-height:1.8;
 }
 
 footer {
-  background:var(--ink);
-  color:var(--paper);
-  padding:30px 5vw;
+  background:var(--black);
+  color:white;
+  padding:35px 6%;
   display:flex;
   justify-content:space-between;
   gap:20px;
-  font-size:.7rem;
-  letter-spacing:.1em;
+  font-size:10px;
+  letter-spacing:2px;
   text-transform:uppercase;
 }
 
 @media(max-width:800px) {
+  .topbar {height:70px;}
   nav {gap:12px;}
   nav a:not(.nav-button) {display:none;}
 
   .hero {
     grid-template-columns:1fr;
-    padding-top:70px;
+    padding-top:65px;
   }
 
-  .hero-art {min-height:330px;}
+  .hero-visual {height:350px;}
 
   .services {grid-template-columns:1fr;}
 
-  .process {grid-template-columns:1fr 1fr;}
+  .process-grid {grid-template-columns:1fr 1fr;}
 
-  .sample-box {grid-template-columns:1fr;}
+  .visual-story {grid-template-columns:1fr;}
+
+  .section {padding:80px 6%;}
+
+  .section-heading {letter-spacing:-4px;}
+
+  .cta h2 {letter-spacing:-5px;}
 
   footer {flex-direction:column;}
 }
 
 @media(max-width:450px) {
-  .process {grid-template-columns:1fr;}
+  .process-grid {grid-template-columns:1fr;}
+  h1 {font-size:76px;}
 }
 </style>
 </head>
@@ -312,12 +379,12 @@ footer {
 <body>
 
 <header class="topbar">
-  <a href="#" class="logo">OFF<span>/</span>SCRIPT</a>
+  <a class="logo" href="#">OFF<span>/</span>SCRIPT</a>
 
   <nav>
     <a href="#services">Services</a>
-    <a href="#process">How it works</a>
-    <a href="#start" class="nav-button">Start a project ↗</a>
+    <a href="#process">Process</a>
+    <a class="nav-button" href="#start">Start a project ↗</a>
   </nav>
 </header>
 
@@ -326,70 +393,74 @@ footer {
 <section class="hero">
 
   <div>
-    <div class="eyebrow">Your idea. Our connections. Real products.</div>
+    <div class="label">Independent ideas. Real-world pieces.</div>
 
-    <h1>YOUR IDEA.<br><em>MADE</em><br>REAL.</h1>
+    <h1>YOUR<br><span>IDEA.</span><br>MADE.</h1>
 
-    <p class="hero-copy">
-      Have a clothing design you've always wanted to bring to life?
-      OFFSCRIPT helps turn your sketches and concepts into real products
-      by connecting your ideas with design development and manufacturing.
+    <p class="hero-text">
+      Have a design you've always wanted to bring to life?
+      We help turn clothing concepts into real products by
+      connecting creative minds with design development
+      and manufacturing partners.
     </p>
 
-    <a href="#start" class="button">Start your design ↗</a>
+    <a class="button" href="#start">Bring your idea to life ↗</a>
   </div>
 
-  <div class="hero-art">
-    <div>IDEAS<br>INTO<br>REALITY.</div>
+  <div class="hero-visual">
+    <h2>CREATE<br>WITHOUT<br>LIMITS.</h2>
+    <div class="visual-caption">OFFSCRIPT — EST. 2026</div>
   </div>
 
 </section>
 
-<div class="ticker">
-  FROM YOUR SKETCHBOOK TO THE REAL WORLD ✳ BUILD YOUR VISION ✳
+<div class="marquee">
+  YOUR VISION. YOUR DESIGN. YOUR NEXT MOVE. ✳ OFFSCRIPT.
 </div>
 
-<section id="services">
+<section class="section" id="services">
 
-  <div class="eyebrow">01 / What we do</div>
+  <div class="label">01 / What we do</div>
 
-  <h2 class="section-title">WE HELP YOU<br>MAKE IT HAPPEN.</h2>
+  <h2 class="section-heading">
+    IDEAS DON'T<br>MAKE THEMSELVES.
+  </h2>
 
   <p class="intro">
-    You bring the creativity. We help you navigate the process of
-    turning that creativity into a finished clothing product.
-    Whether you have one design or an entire collection, we help
-    you figure out the next steps.
+    You bring the creativity. We help you navigate the
+    process of turning that creativity into a finished
+    clothing product.
   </p>
 
   <div class="services">
 
-    <article class="card">
-      <div class="card-number">01 — DESIGN DEVELOPMENT</div>
-      <h3>Start with an idea.</h3>
+    <article class="service">
+      <div class="service-number">01 — DEVELOPMENT</div>
+      <h3>Develop the idea.</h3>
       <p>
-        Submit your sketches, inspiration pictures, colors, and
-        clothing concepts. We help develop your idea into
-        clearer product specifications.
+        Bring your sketches, references, and inspiration.
+        We'll help define the details needed to develop
+        your clothing concept.
       </p>
     </article>
 
-    <article class="card">
-      <div class="card-number">02 — MANUFACTURER SOURCING</div>
-      <h3>Find the right fit.</h3>
+    <article class="service">
+      <div class="service-number">02 — SOURCING</div>
+      <h3>Find your manufacturer.</h3>
       <p>
-        We research manufacturing partners based on your design,
-        materials, budget, production needs, and desired quantities.
+        We research potential manufacturing partners
+        based on your design, materials, budget,
+        and production requirements.
       </p>
     </article>
 
-    <article class="card">
-      <div class="card-number">03 — SAMPLE DEVELOPMENT</div>
-      <h3>See it come alive.</h3>
+    <article class="service">
+      <div class="service-number">03 — PRODUCTION</div>
+      <h3>Make it real.</h3>
       <p>
-        Coordinate a prototype or sample with the selected
-        manufacturer so you can review the product before
-        committing to a larger order.
+        Coordinate a sample, review the finished piece,
+        make adjustments, and move toward production
+        after approval.
       </p>
     </article>
 
@@ -397,79 +468,67 @@ footer {
 
 </section>
 
-<section class="dark-section" id="process">
+<section class="section process-section" id="process">
 
-  <div class="eyebrow">02 / The process</div>
+  <div class="label">02 / The journey</div>
 
-  <h2 class="section-title">FROM SKETCH<br>TO PRODUCTION.</h2>
+  <h2 class="section-heading">
+    FROM SKETCH<br>TO STREET.
+  </h2>
 
-  <p class="intro">
-    Every great product starts somewhere. Here's how we'll
-    help guide your idea through the development process.
-  </p>
+  <div class="process-grid">
 
-  <div class="process">
-
-    <div class="process-item">
-      <div class="card-number">STEP 01</div>
+    <div class="process-card">
+      <span>STEP 01</span>
       <h3>Submit your idea.</h3>
-      <p>
-        Tell us what you want to create and provide your
-        sketches, references, and project details.
-      </p>
+      <p>Share your design, inspiration, and project goals.</p>
     </div>
 
-    <div class="process-item">
-      <div class="card-number">STEP 02</div>
+    <div class="process-card">
+      <span>STEP 02</span>
       <h3>Explore options.</h3>
-      <p>
-        We review your project and research suitable
-        manufacturing partners.
-      </p>
+      <p>We research manufacturers and development options.</p>
     </div>
 
-    <div class="process-item">
-      <div class="card-number">STEP 03</div>
-      <h3>Review a sample.</h3>
-      <p>
-        Coordinate a sample, review its quality, and
-        request adjustments if needed.
-      </p>
+    <div class="process-card">
+      <span>STEP 03</span>
+      <h3>Approve a sample.</h3>
+      <p>Review a prototype and request changes if needed.</p>
     </div>
 
-    <div class="process-item">
-      <div class="card-number">STEP 04</div>
+    <div class="process-card">
+      <span>STEP 04</span>
       <h3>Start production.</h3>
-      <p>
-        Once you approve the sample and production quote,
-        move forward with your order.
-      </p>
+      <p>Approve the quote and move forward with your order.</p>
     </div>
 
   </div>
 
 </section>
 
-<section class="sample-section">
+<section class="section">
 
-  <div class="sample-box">
+  <div class="label">03 / Built around your vision</div>
 
-    <div>
-      <div class="eyebrow">03 / Your vision matters</div>
-      <h2>DON'T JUST<br>IMAGINE IT.</h2>
+  <h2 class="section-heading">YOU CREATE.<br>WE CONNECT.</h2>
+
+  <div class="visual-story">
+
+    <div class="story-card">
+      <div class="story-tag">YOUR IDEA</div>
+      <h3>START<br>WITH A<br>SKETCH.</h3>
+      <p>
+        A drawing, a concept, a hoodie you've imagined.
+        Every project starts somewhere.
+      </p>
     </div>
 
-    <div>
+    <div class="story-card">
+      <div class="story-tag">YOUR FUTURE PRODUCT</div>
+      <h3>MAKE<br>IT YOUR<br>OWN.</h3>
       <p>
-        You shouldn't need to own a factory, purchase expensive
-        equipment, or understand the entire manufacturing industry
-        to start developing your clothing ideas.
-      </p>
-
-      <p>
-        That's where OFFSCRIPT comes in. We help you understand
-        the process, explore your options, and take the next step
-        toward making your design real.
+        Develop your design, explore manufacturing,
+        and work toward a product you can call yours.
       </p>
     </div>
 
@@ -479,17 +538,18 @@ footer {
 
 <section class="cta" id="start">
 
-  <div class="eyebrow">04 / Your project starts here</div>
+  <div class="label">04 / Your next move</div>
 
-  <h2>LET'S BUILD<br>YOUR IDEA.</h2>
+  <h2>LET'S MAKE<br>IT REAL.</h2>
 
   <p>
-    Have a sketch, a concept, or an entire collection in mind?
-    Get in touch and tell us what you're dreaming up.
+    Have a clothing design or an idea for a collection?
+    Tell us what you're imagining.
   </p>
 
-  <a class="button" href="mailto:hello@yourdomain.com?subject=OFFSCRIPT%20Design%20Inquiry">
-    Submit a project inquiry ↗
+  <a class="button"
+     href="mailto:hello@yourdomain.com?subject=OFFSCRIPT%20Project%20Inquiry">
+     Start your project ↗
   </a>
 
 </section>
@@ -498,7 +558,7 @@ footer {
 
 <footer>
   <div>OFF/SCRIPT — Make your mark.</div>
-  <div>Design development. Manufacturing connections.</div>
+  <div>Design. Development. Manufacturing.</div>
   <div>© <span id="year"></span> OFFSCRIPT</div>
 </footer>
 
