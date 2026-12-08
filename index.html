@@ -259,7 +259,45 @@ We'll help you explore the next steps.
 
 <button class="button dark" onclick="showPage('contact')">SUBMIT AN INQUIRY →</button>
 </section>
+
+<section class="section">
+<h2>Submit Your Design</h2>
+
+<p>Have a clothing idea? Send us your design and tell us what you're looking to create.</p>
+
+<form class="form"
+action="https://formsubmit.co/YOUR-EMAIL-HERE"
+method="POST"
+enctype="multipart/form-data">
+
+<input type="hidden" name="_subject" value="New OFFSCRIPT Design Submission">
+
+<input type="text" name="name" placeholder="Your name" required>
+
+<input type="email" name="email" placeholder="Your email" required>
+
+<select name="project" required>
+<option value="">Choose your project</option>
+<option>Custom Clothing</option>
+<option>Original Clothing Design</option>
+<option>Complete Clothing Collection</option>
+</select>
+
+<input type="text" name="clothing_type" placeholder="Type of clothing">
+
+<textarea name="description" placeholder="Describe your design..." required></textarea>
+
+<label>Upload your design:</label>
+<input type="file" name="attachment" accept="image/*">
+
+<button class="button dark" type="submit">SUBMIT DESIGN →</button>
+
+</form>
+</section>
+
 </div>
+
+<!-- MANUFACTURE -->
 
 <!-- MANUFACTURE -->
 
