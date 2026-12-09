@@ -269,28 +269,56 @@ We'll help you explore the next steps.
 action="https://formsubmit.co/ashlynishere1.2@gmail.com"
 method="POST"
 enctype="multipart/form-data">
-
 <input type="hidden" name="_subject" value="New OFFSCRIPT Design Submission">
-
-<input type="text" name="name" placeholder="Your name" required>
-
-<input type="email" name="email" placeholder="Your email" required>
-
+<input type="text" name="name" placeholder="Your full name" required>
+<input type="email" name="email" placeholder="Your email address" required>
+<input type="text" name="brand_name" placeholder="Brand or business name (if applicable)">
 <select name="project" required>
-<option value="">Choose your project</option>
+<option value="">What are you looking to create?</option>
 <option>Custom Clothing</option>
 <option>Original Clothing Design</option>
 <option>Complete Clothing Collection</option>
 </select>
+<select name="clothing_type" required>
+<option value="">Select clothing type</option>
+<option>T-Shirts</option>
+<option>Hoodies</option>
+<option>Sweatpants</option>
+<option>Shorts</option>
+<option>Jackets</option>
+<option>Multiple Clothing Items</option>
+<option>Other</option>
+</select>
 
-<input type="text" name="clothing_type" placeholder="Type of clothing">
+Preferred colors:
+Preferred fabric or material:
+Size range:
+Estimated order quantity:
+<option value="">Select estimated quantity</option>
+<option>1–10 pieces</option>
+<option>10–50 pieces</option>
+<option>50–100 pieces</option>
+<option>100–250 pieces</option>
+<option>250+ pieces</option>
+<option>Not sure yet</option>
+</select>
 
-<textarea name="description" placeholder="Describe your design..." required></textarea>
+Estimated budget:
+<option value="">Select your budget</option>
+<option>Under $250</option>
+<option>$250–$500</option>
+<option>$500–$1,000</option>
+<option>$1,000–$2,500</option>
+<option>$2,500+</option>
+<option>Not sure yet</option>
+</select>
 
-<label>Upload your design:</label>
-<input type="file" name="attachment" accept="image/*">
+Upload your designs or inspiration pictures:
+Describe your vision:
 
-<button class="button dark" type="submit">SUBMIT DESIGN →</button>
+<textarea name="description" placeholder="Tell us about your design, details, logos, special features, and everything you envision..." required></textarea>
+
+SUBMIT DESIGN →
 
 </form>
 </section>
