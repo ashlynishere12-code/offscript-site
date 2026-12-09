@@ -367,44 +367,77 @@ MORE DESIGNS COMING SOON
 <div id="create" class="page">
 
 <section class="hero">
-<h1>START WITH AN IDEA.</h1>
-<p>
-Every clothing brand starts somewhere.
-Bring us your inspiration, sketches, or finished designs.
-We'll help you explore the next steps.
+
+<p style="letter-spacing:4px;font-size:12px;font-weight:bold;">
+OFFSCRIPT PROJECT DEVELOPMENT
 </p>
+
+<h1>YOUR IDEA.<br>OUR NEXT MOVE.</h1>
+
+<p>
+Every great clothing brand starts with an idea.
+
+Whether you have a finished design, a simple sketch,
+or just an idea in your head, OFFSCRIPT helps you
+explore the journey from concept to production.
+</p>
+
+<button class="button" onclick="document.getElementById('project-form').scrollIntoView({behavior:'smooth'});">
+START YOUR PROJECT →
+</button>
+
 </section>
 
+
 <section class="section">
-<h2>What do you want to create?</h2>
+
+<h2>WHAT DO YOU WANT TO CREATE?</h2>
+
+<p>Every project is different. Choose the direction that best describes your vision.</p>
 
 <div class="cards">
 
 <div class="card">
-<h3>Custom Clothing</h3>
-<p>Start with existing clothing and customize it to match your vision.</p>
+<h3>01. CUSTOM CLOTHING</h3>
+<p>
+Start with existing clothing and explore
+customization, graphics, logos, and unique details.
+</p>
 </div>
 
 <div class="card">
-<h3>Original Designs</h3>
-<p>Bring your own original clothing concepts and explore product development.</p>
+<h3>02. ORIGINAL DESIGNS</h3>
+<p>
+Bring your own clothing concepts and
+explore turning your ideas into products.
+</p>
 </div>
 
 <div class="card">
-<h3>Design Development</h3>
-<p>Need help turning an idea into a finished design? Start here.</p>
+<h3>03. COMPLETE COLLECTIONS</h3>
+<p>
+Develop multiple clothing pieces that
+work together as one collection.
+</p>
 </div>
 
 </div>
+
 </section>
 
-<section class="section">
 
-<h2>LET'S BRING YOUR IDEA TO LIFE.</h2>
+<section class="section" id="project-form">
+
+<p style="letter-spacing:3px;font-size:12px;font-weight:bold;">
+YOUR PROJECT STARTS HERE
+</p>
+
+<h2>LET'S BUILD SOMETHING DIFFERENT.</h2>
 
 <p>
-Tell us about your vision. The more details you provide,
-the better we can understand what you're looking to create.
+Tell us about your vision. Provide as much
+information as possible so we can better
+understand your project.
 </p>
 
 <form class="form"
@@ -412,49 +445,60 @@ action="https://formsubmit.co/ashlynishere1.2@gmail.com"
 method="POST"
 enctype="multipart/form-data">
 
-<input type="hidden" name="_subject" value="New OFFSCRIPT Design Submission">
+<input type="hidden" name="_subject" value="New OFFSCRIPT Project Inquiry">
 
-<label>Your Name</label>
+<label>YOUR NAME *</label>
 <input type="text" name="name" placeholder="Full name" required>
 
-<label>Email Address</label>
-<input type="email" name="email" placeholder="Email address" required>
+<label>EMAIL ADDRESS *</label>
+<input type="email" name="email" placeholder="Your email address" required>
 
-<label>Brand Name (if applicable)</label>
-<input type="text" name="brand_name" placeholder="Your brand name">
+<label>BRAND NAME</label>
+<input type="text" name="brand_name" placeholder="Your brand name (if applicable)">
 
-<label>What are you looking to develop?</label>
+<label>WHAT ARE YOU LOOKING TO DEVELOP? *</label>
+
 <select name="project" required>
-<option value="">Choose your project</option>
+<option value="">Select your project</option>
 <option>Custom Clothing</option>
 <option>Original Clothing Design</option>
 <option>Complete Clothing Collection</option>
+<option>Design Development Assistance</option>
 </select>
 
-<label>What type of clothing?</label>
+
+<label>WHAT TYPE OF CLOTHING? *</label>
+
 <select name="clothing_type" required>
 <option value="">Choose clothing type</option>
 <option>T-Shirts</option>
 <option>Hoodies</option>
+<option>Sweatshirts</option>
 <option>Sweatpants</option>
 <option>Shorts</option>
 <option>Jackets</option>
+<option>Matching Sets</option>
 <option>Multiple Clothing Items</option>
 <option>Other</option>
 </select>
 
-<label>Preferred Colors</label>
-<input type="text" name="colors" placeholder="Tell us your color preferences">
 
-<label>Preferred Fabric or Material</label>
+<label>PREFERRED COLORS</label>
+<input type="text" name="colors" placeholder="Example: Black, orange, white">
+
+
+<label>FABRIC OR MATERIAL PREFERENCES</label>
 <input type="text" name="fabric" placeholder="Cotton, fleece, polyester, etc.">
 
-<label>Size Range</label>
+
+<label>SIZE RANGE</label>
 <input type="text" name="sizes" placeholder="Example: XS–XXL">
 
-<label>Estimated Production Quantity</label>
+
+<label>ESTIMATED ORDER QUANTITY</label>
+
 <select name="quantity">
-<option value="">Choose estimated quantity</option>
+<option value="">Select estimated quantity</option>
 <option>1–10 pieces</option>
 <option>10–50 pieces</option>
 <option>50–100 pieces</option>
@@ -463,9 +507,11 @@ enctype="multipart/form-data">
 <option>Not sure yet</option>
 </select>
 
-<label>Estimated Budget</label>
+
+<label>ESTIMATED BUDGET</label>
+
 <select name="budget">
-<option value="">Choose estimated budget</option>
+<option value="">Select estimated budget</option>
 <option>Under $250</option>
 <option>$250–$500</option>
 <option>$500–$1,000</option>
@@ -474,70 +520,140 @@ enctype="multipart/form-data">
 <option>Not sure yet</option>
 </select>
 
-<label>Upload Your Design or Inspiration</label>
-<input type="file" name="attachment" accept="image/*,.pdf">
 
-<label>Tell Us About Your Vision</label>
-<textarea name="description" placeholder="Describe your design, logos, special features, materials, and everything you envision..." required></textarea>
+<label>UPLOAD YOUR DESIGN OR INSPIRATION</label>
 
-<button type="submit" class="button dark">
-SUBMIT YOUR DESIGN →
+<input type="file"
+name="attachment"
+accept="image/*,.pdf">
+
+<p style="font-size:12px;">
+Upload sketches, reference pictures, logos,
+or existing design concepts.
+</p>
+
+
+<label>TELL US ABOUT YOUR VISION *</label>
+
+<textarea
+name="description"
+placeholder="Describe your design, special details, logos, materials, colors, and anything else you envision..."
+required
+style="min-height:160px;"
+></textarea>
+
+
+<label>ANYTHING ELSE WE SHOULD KNOW?</label>
+
+<textarea
+name="additional_details"
+placeholder="Share additional ideas, questions, or project details..."
+></textarea>
+
+
+<button type="submit" class="button dark" style="width:100%;margin-top:20px;">
+SUBMIT YOUR PROJECT →
 </button>
+
+<p style="font-size:12px;text-align:center;margin-top:15px;">
+Submitting an inquiry does not commit you to an order.
+</p>
 
 </form>
 
-</section><section class="section">
-<h2>What Happens Next?</h2>
-<p>From your first idea to your finished product, we help guide you through the process.</p>
+</section>
+
+
+<section class="section">
+
+<h2>FROM IDEA TO PRODUCTION.</h2>
+
+<p>
+A clear process. Your vision at the center of every step.
+</p>
 
 <div class="cards">
 
 <div class="card">
 <h3>01. SUBMIT</h3>
-<p>Send us your design, ideas, and project details.</p>
+<p>
+Send us your design, inspiration,
+and project details.
+</p>
 </div>
 
 <div class="card">
 <h3>02. REVIEW</h3>
-<p>We review your vision and explore the best manufacturing options.</p>
+<p>
+We'll review your vision and explore
+potential manufacturing options.
+</p>
 </div>
 
 <div class="card">
 <h3>03. DEVELOP</h3>
-<p>We coordinate a sample for you to review and approve.</p>
+<p>
+Explore sample development and
+review your design before production.
+</p>
 </div>
 
 <div class="card">
 <h3>04. PRODUCE</h3>
-<p>Once you approve your sample, we help coordinate your production order.</p>
+<p>
+Once the sample and pricing are approved,
+we can move toward production.
+</p>
 </div>
 
 </div>
-</section><section class="section">
-<h2>Pricing & Process</h2>
 
-<p>Every clothing project is different. Pricing is based on your design, materials, production requirements, and order quantity.</p>
+</section>
+
+
+<section class="section">
+
+<h2>TRANSPARENT FROM THE START.</h2>
 
 <div class="cards">
 
 <div class="card">
-<h3>Sample Development</h3>
-<p>Sample pricing is determined by your design and the materials needed. You'll receive a quote before moving forward.</p>
+<h3>SAMPLE DEVELOPMENT</h3>
+<p>
+Sample costs depend on the design,
+materials, and development requirements.
+</p>
 </div>
 
 <div class="card">
-<h3>Manufacturing Costs</h3>
-<p>Production costs depend on the style, fabric, complexity, and quantity of your order.</p>
+<h3>MANUFACTURING</h3>
+<p>
+Production pricing depends on clothing
+type, materials, complexity, and quantity.
+</p>
 </div>
 
 <div class="card">
-<h3>Before Production</h3>
-<p>Review your sample and pricing before deciding whether to move forward with a larger order.</p>
+<h3>YOUR APPROVAL</h3>
+<p>
+Review your sample and receive pricing
+before deciding whether to proceed.
+</p>
 </div>
 
 </div>
 
-<p style="margin-top:25px;"><strong>No commitment required to submit an inquiry.</strong> We'll discuss your project and provide the next steps.</p>
+<p style="margin-top:25px;">
+<strong>Your idea deserves to be explored.</strong>
+There is no obligation to place an order
+when submitting an inquiry.
+</p>
+
+<button class="button dark"
+onclick="document.getElementById('project-form').scrollIntoView({behavior:'smooth'});">
+START YOUR PROJECT →
+</button>
+
 </section>
 
 </div>
