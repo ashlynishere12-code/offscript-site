@@ -241,6 +241,7 @@ We'll help you explore the next steps.
 <h2>What do you want to create?</h2>
 
 <div class="cards">
+
 <div class="card">
 <h3>Custom Clothing</h3>
 <p>Start with existing clothing and customize it to match your vision.</p>
@@ -255,33 +256,46 @@ We'll help you explore the next steps.
 <h3>Design Development</h3>
 <p>Need help turning an idea into a finished design? Start here.</p>
 </div>
-</div>
 
-<button type="submit" class="button dark" style="display:block; position:relative; z-index:10; cursor:pointer; width:100%;">
-SUBMIT YOUR DESIGN →
-</button></section>
+</div>
+</section>
 
 <section class="section">
-<h2>Submit Your Design</h2>
 
-<p>Have a clothing idea? Send us your design and tell us what you're looking to create.</p>
+<h2>LET'S BRING YOUR IDEA TO LIFE.</h2>
+
+<p>
+Tell us about your vision. The more details you provide,
+the better we can understand what you're looking to create.
+</p>
 
 <form class="form"
 action="https://formsubmit.co/ashlynishere1.2@gmail.com"
 method="POST"
 enctype="multipart/form-data">
+
 <input type="hidden" name="_subject" value="New OFFSCRIPT Design Submission">
-<input type="text" name="name" placeholder="Your full name" required>
-<input type="email" name="email" placeholder="Your email address" required>
-<input type="text" name="brand_name" placeholder="Brand or business name (if applicable)">
+
+<label>Your Name</label>
+<input type="text" name="name" placeholder="Full name" required>
+
+<label>Email Address</label>
+<input type="email" name="email" placeholder="Email address" required>
+
+<label>Brand Name (if applicable)</label>
+<input type="text" name="brand_name" placeholder="Your brand name">
+
+<label>What are you looking to develop?</label>
 <select name="project" required>
-<option value="">What are you looking to create?</option>
+<option value="">Choose your project</option>
 <option>Custom Clothing</option>
 <option>Original Clothing Design</option>
 <option>Complete Clothing Collection</option>
 </select>
+
+<label>What type of clothing?</label>
 <select name="clothing_type" required>
-<option value="">Select clothing type</option>
+<option value="">Choose clothing type</option>
 <option>T-Shirts</option>
 <option>Hoodies</option>
 <option>Sweatpants</option>
@@ -291,11 +305,18 @@ enctype="multipart/form-data">
 <option>Other</option>
 </select>
 
-Preferred colors:
-Preferred fabric or material:
-Size range:
-Estimated order quantity:
-<option value="">Select estimated quantity</option>
+<label>Preferred Colors</label>
+<input type="text" name="colors" placeholder="Tell us your color preferences">
+
+<label>Preferred Fabric or Material</label>
+<input type="text" name="fabric" placeholder="Cotton, fleece, polyester, etc.">
+
+<label>Size Range</label>
+<input type="text" name="sizes" placeholder="Example: XS–XXL">
+
+<label>Estimated Production Quantity</label>
+<select name="quantity">
+<option value="">Choose estimated quantity</option>
 <option>1–10 pieces</option>
 <option>10–50 pieces</option>
 <option>50–100 pieces</option>
@@ -304,8 +325,9 @@ Estimated order quantity:
 <option>Not sure yet</option>
 </select>
 
-Estimated budget:
-<option value="">Select your budget</option>
+<label>Estimated Budget</label>
+<select name="budget">
+<option value="">Choose estimated budget</option>
 <option>Under $250</option>
 <option>$250–$500</option>
 <option>$500–$1,000</option>
@@ -314,18 +336,21 @@ Estimated budget:
 <option>Not sure yet</option>
 </select>
 
-Upload your designs or inspiration pictures:
-Describe your vision:
+<label>Upload Your Design or Inspiration</label>
+<input type="file" name="attachment" accept="image/*,.pdf">
 
-<textarea name="description" placeholder="Tell us about your design, details, logos, special features, and everything you envision..." required></textarea>
+<label>Tell Us About Your Vision</label>
+<textarea name="description" placeholder="Describe your design, logos, special features, materials, and everything you envision..." required></textarea>
 
-SUBMIT DESIGN →
+<button type="submit" class="button dark">
+SUBMIT YOUR DESIGN →
+</button>
 
 </form>
+
 </section>
 
 </div>
-
 <!-- MANUFACTURE -->
 
 <div id="manufacture" class="page">
