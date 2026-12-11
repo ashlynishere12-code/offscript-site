@@ -878,7 +878,36 @@ enctype="multipart/form-data">
 </select>
 
 <input type="number" name="quantity" placeholder="How many pieces?" min="1" required>
+WHERE WOULD YOU PREFER YOUR CLOTHING TO BE MANUFACTURED?
 
+<select name="manufacturing_location">
+<option value="">Select preference</option>
+<option>United States</option>
+<option>International</option>
+<option>No preference</option>
+<option>Not sure yet</option>
+</select>
+
+DO YOU NEED A SAMPLE BEFORE PRODUCTION?
+
+<select name="sample_preference">
+<option value="">Select an option</option>
+<option>Yes, I want to review a sample</option>
+<option>No</option>
+<option>I'd like to discuss my options</option>
+</select>
+
+ESTIMATED MANUFACTURING BUDGET
+
+<select name="manufacturing_budget">
+<option value="">Select your budget</option>
+<option>Under $250</option>
+<option>$250–$500</option>
+<option>$500–$1,000</option>
+<option>$1,000–$2,500</option>
+<option>$2,500+</option>
+<option>Not sure yet</option>
+</select>
 <select name="material">
 <option value="">Preferred material</option>
 <option>Cotton</option>
