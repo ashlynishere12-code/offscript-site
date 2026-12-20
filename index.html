@@ -6,34 +6,40 @@
 <title>OFFSCRIPT | Build Your Clothing Brand</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
 
 body{
 font-family:Arial,sans-serif;
 background:#f7f6f3;
 color:#171717;
+line-height:1.6;
 }
 
 header{
 background:#111;
 color:white;
-padding:22px 7%;
+padding:22px 5%;
 display:flex;
 justify-content:space-between;
 align-items:center;
 flex-wrap:wrap;
+gap:15px;
 }
 
 .logo{
 font-size:27px;
-font-weight:900;
-letter-spacing:5px;
+letter-spacing:4px;
+font-weight:bold;
 }
 
 nav{
 display:flex;
-gap:22px;
 flex-wrap:wrap;
+gap:10px;
 }
 
 nav button{
@@ -43,121 +49,196 @@ color:white;
 font-size:12px;
 letter-spacing:1px;
 cursor:pointer;
+padding:8px;
 }
 
-nav button:hover{color:#b7b7b7}
+nav button:hover{
+color:#c7b9a5;
+}
 
-.page{display:none;min-height:75vh}
-.page.active{display:block}
+.page{
+display:none;
+padding:55px 7%;
+min-height:70vh;
+}
+
+.page.active{
+display:block;
+}
 
 .hero{
-min-height:590px;
-background:#171717;
-color:white;
-padding:100px 9%;
-display:flex;
-flex-direction:column;
-justify-content:center;
+text-align:center;
+padding:90px 20px;
+background:#e9e5df;
 }
 
 .hero h1{
-font-size:clamp(48px,9vw,100px);
-letter-spacing:-4px;
-max-width:850px;
-line-height:1;
+font-size:clamp(32px,6vw,65px);
+letter-spacing:3px;
+margin-bottom:18px;
 }
 
 .hero p{
-font-size:18px;
-color:#ccc;
-margin:25px 0;
-max-width:550px;
-line-height:1.7;
+max-width:650px;
+margin:0 auto 25px;
+font-size:17px;
 }
 
 .button{
 display:inline-block;
-background:white;
-color:#111;
-padding:16px 27px;
-border:none;
-font-weight:bold;
-cursor:pointer;
-margin:8px 8px 8px 0;
-}
-
-.button.dark{
 background:#111;
 color:white;
+padding:13px 25px;
+text-decoration:none;
+border:none;
+cursor:pointer;
+letter-spacing:1px;
+margin:8px 5px;
+}
+
+.button:hover{
+background:#444;
+}
+
+h2{
+font-size:30px;
+margin-bottom:18px;
+}
+
+h3{
+margin-bottom:10px;
 }
 
 .section{
-padding:85px 9%;
+margin:55px auto;
+max-width:1100px;
 }
 
-.section h2{
-font-size:42px;
-margin-bottom:20px;
-}
-
-.section p{
-line-height:1.8;
-max-width:700px;
-color:#555;
+.intro{
+max-width:750px;
+margin-bottom:30px;
 }
 
 .cards{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-margin-top:35px;
+gap:22px;
+margin-top:25px;
 }
 
 .card{
-background:#eae9e5;
-padding:35px;
-min-height:210px;
-}
-
-.card h3{font-size:23px;margin-bottom:15px}
-
-.card p{font-size:14px}
-
-.form{
-max-width:650px;
-margin-top:30px;
-}
-
-input,textarea,select{
-width:100%;
-padding:15px;
-margin:9px 0;
-border:1px solid #ccc;
 background:white;
-font-size:15px;
+padding:28px;
+border:1px solid #e2ded8;
 }
 
-textarea{min-height:130px}
+.card p{
+font-size:14px;
+color:#555;
+}
+
+.price{
+font-size:28px;
+font-weight:bold;
+margin:15px 0;
+}
+
+.small{
+font-size:13px;
+color:#666;
+}
+
+.creator{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px;
+align-items:center;
+}
+
+.creator img{
+width:100%;
+max-width:400px;
+display:block;
+margin:auto;
+}
+
+.hoodie{
+width:100%;
+max-width:450px;
+display:block;
+margin:25px auto;
+}
+
+form{
+max-width:750px;
+background:white;
+padding:30px;
+margin-top:25px;
+border:1px solid #e2ded8;
+}
+
+label{
+display:block;
+font-weight:bold;
+margin:15px 0 5px;
+font-size:14px;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+border:1px solid #ccc;
+font-family:Arial,sans-serif;
+font-size:14px;
+}
+
+textarea{
+min-height:120px;
+resize:vertical;
+}
+
+.disclaimer{
+font-size:12px;
+color:#666;
+margin-top:15px;
+line-height:1.5;
+}
 
 footer{
 background:#111;
 color:white;
-padding:35px 8%;
 text-align:center;
+padding:30px 15px;
+font-size:13px;
 }
 
 footer p{
-color:#aaa;
-font-size:12px;
-margin-top:10px;
+margin:5px;
 }
 
-@media(max-width:650px){
-header{gap:20px}
-nav{gap:13px}
-nav button{font-size:10px}
-.hero{min-height:500px}
-.section{padding:60px 7%}
+hr{
+border:0;
+border-top:1px solid #ddd;
+margin:35px 0;
+}
+
+@media(max-width:600px){
+header{
+justify-content:center;
+text-align:center;
+}
+
+nav{
+justify-content:center;
+}
+
+.page{
+padding:35px 6%;
+}
+
+form{
+padding:20px;
+}
 }
 </style>
 </head>
@@ -165,990 +246,573 @@ nav button{font-size:10px}
 <body>
 
 <header>
-<div class="logo">OFFSCRIPT.</div>
+<div class="logo">OFFSCRIPT</div>
 
 <nav>
 <button onclick="showPage('home')">HOME</button>
 <button onclick="showPage('create')">CREATE</button>
 <button onclick="showPage('manufacture')">MANUFACTURE</button>
 <button onclick="showPage('brand')">BUILD A BRAND</button>
+<button onclick="showPage('pricing')">PRICING</button>
+<button onclick="showPage('process')">HOW IT WORKS</button>
+<button onclick="showPage('portfolio')">PORTFOLIO</button>
+<button onclick="showPage('faq')">FAQ</button>
 <button onclick="showPage('contact')">CONTACT</button>
 </nav>
 </header>
 
-<!-- HOME -->
+
+<!-- HOME PAGE -->
 
 <div id="home" class="page active">
 
 <section class="hero">
-
-<p style="letter-spacing:4px;font-size:13px;font-weight:bold;">
-YOUR VISION STARTS HERE
-</p>
-
 <h1>YOUR IDEAS.<br>YOUR BRAND.<br>YOUR NEXT MOVE.</h1>
 
 <p>
-You have the vision. We'll help you explore
-the steps to bring it to life.
-
-From developing your first clothing design
-to finding manufacturing options and building
-your brand, OFFSCRIPT helps turn ideas
-into opportunities.
+OFFSCRIPT helps aspiring clothing brands turn their ideas into real products.
+From developing your first design to connecting with manufacturers and building your brand,
+we help you take the next step.
 </p>
 
-<div style="margin-top:30px;">
 <button class="button" onclick="showPage('create')">
-START YOUR PROJECT →
-</button>
-</div>
-
-<button class="button" onclick="showPage('brand')">
-BUILD YOUR BRAND
+START YOUR PROJECT
 </button>
 
+<button class="button" onclick="showPage('process')">
+HOW IT WORKS
+</button>
 </section>
+
 
 <section class="section">
+<h2>YOUR BRAND STARTS WITH AN IDEA.</h2>
 
-<p style="letter-spacing:3px;font-size:12px;font-weight:bold;">
-WELCOME TO OFFSCRIPT
-</p>
-
-<h2>More Than Just a Clothing Brand.</h2>
-
-<p>
-OFFSCRIPT is a clothing development and brand
-support service designed for creators, entrepreneurs,
-and future clothing brands.
-
-Whether you're starting with a simple idea or
-already have a complete design, we're here to
-help you explore what's possible.
-</p>
-
-</section>
-
-<section class="section">
-
-<h2>From Idea to Reality.</h2>
-
-<p>
-Three essential steps. One vision.
-Your clothing brand deserves a place to begin.
-</p>
-
-<div class="cards">
-
-<div class="card">
-<h3>01. CREATE</h3>
-<p>
-Bring your clothing ideas to the table.
-Explore design development, customization,
-and turning concepts into products.
-</p>
-<button class="button dark"
-onclick="showPage('create')">
-EXPLORE CREATE →
-</button>
-</div>
-
-<div class="card">
-<h3>02. MANUFACTURE</h3>
-<p>
-Explore manufacturing options, sample
-development, materials, and production
-for your clothing designs.
-</p>
-<button class="button dark"
-onclick="showPage('manufacture')">
-EXPLORE MANUFACTURING →
-</button>
-</div>
-
-<div class="card">
-<h3>03. BUILD A BRAND</h3>
-<p>
-Develop your brand identity, labels,
-packaging, online presence, and
-marketing direction.
-</p>
-<button class="button dark"
-onclick="showPage('brand')">
-BUILD YOUR BRAND →
-</button>
-</div>
-
-</div>
-
-</section>
-<!-- OFFSCRIPT PRICING -->
-
-<section class="section" id="pricing">
-
-<p style="letter-spacing:3px;font-size:12px;font-weight:bold;">
-INVEST IN YOUR VISION
-</p>
-
-<h2>OFFSCRIPT SERVICES & PRICING.</h2>
-
-<p>
-Choose the level of support that fits your vision.
-Every project starts with a free inquiry.
-You'll only receive an invoice after your project
-has been reviewed and accepted.
+<p class="intro">
+You don't need to know everything about the clothing industry to get started.
+OFFSCRIPT helps guide you through the development process, connects you with manufacturing
+options, and helps you build the foundation of your brand.
 </p>
 
 <div class="cards">
 
 <div class="card">
 <h3>CREATE</h3>
-<h2>$99</h2>
 <p>
-Clothing design development and
-assistance bringing your concepts
-closer to reality.
+Turn your idea into a clothing concept. Get help with design development,
+product details, and preparing your idea for production.
 </p>
+<button class="button" onclick="showPage('create')">EXPLORE</button>
 </div>
 
 <div class="card">
 <h3>MANUFACTURE</h3>
-<h2>$149</h2>
 <p>
-Manufacturing research, coordination,
-and assistance exploring production
-options for your clothing.
+Explore manufacturing options and get help coordinating with production
+partners to bring your clothing concept to life.
 </p>
+<button class="button" onclick="showPage('manufacture')">EXPLORE</button>
 </div>
 
 <div class="card">
 <h3>BUILD A BRAND</h3>
-<h2>$199</h2>
 <p>
-Brand identity, labels, packaging,
-website development, and brand
-launch assistance.
+Create a stronger brand foundation with identity, labels, packaging,
+website planning, and marketing direction.
 </p>
-</div>
-
-<div class="card" style="background:#171717;color:white;">
-<h3>THE COMPLETE PACKAGE</h3>
-<h2 style="color:white;">$399</h2>
-<p style="color:#ccc;">
-The complete OFFSCRIPT experience.
-Create, manufacture, and build your
-clothing brand with one package.
-</p>
-<p style="margin-top:20px;color:white;font-weight:bold;">
-BEST VALUE
-</p>
+<button class="button" onclick="showPage('brand')">EXPLORE</button>
 </div>
 
 </div>
-
-<div style="margin-top:35px;padding:25px;background:#eae9e5;">
-
-<h3>IMPORTANT PRICING INFORMATION</h3>
-
-<p style="font-size:13px;margin-top:12px;">
-Listed prices represent OFFSCRIPT service fees only.
-Manufacturer charges, samples, patterns, grading,
-materials, production, shipping, taxes, and other
-third-party expenses are separate.
-</p>
-
-<p style="font-size:13px;margin-top:12px;">
-All projects begin with a free inquiry.
-After reviewing and accepting your project,
-OFFSCRIPT will provide a service agreement
-and invoice before beginning paid work.
-</p>
-
-</div>
-
-<button class="button dark"
-onclick="showPage('create')"
-style="margin-top:25px;">
-START YOUR PROJECT →
-</button>
-
 </section>
-<section class="section">
 
-<h2>Your Idea Doesn't Have to Be Perfect.</h2>
-
-<p>
-You don't need a finished collection,
-a manufacturing connection, or every
-detail figured out.
-
-You just need somewhere to start.
-
-Tell us about your vision, and we'll
-explore the next steps together.
-</p>
-
-<button class="button dark"
-onclick="showPage('contact')">
-LET'S TALK ABOUT YOUR IDEA →
-</button>
-
-</section>
 
 <section class="section">
+<h2>START WITH A SERVICE.</h2>
 
-<h2>Think Outside the Ordinary.</h2>
-
-<p>
-OFFSCRIPT was created for people who
-want to bring something different into
-the clothing industry.
-
-Your ideas. Your creativity. Your direction.
-
-Let's make something happen.
+<p class="intro">
+Choose the support that fits where you are in your clothing brand journey.
 </p>
 
-<button class="button dark"
-onclick="showPage('create')">
-START WITH OFFSCRIPT →
-</button>
+<div class="cards">
 
+<div class="card">
+<h3>CREATE</h3>
+<div class="price">$99</div>
+<p>Starting service fee</p>
+<button class="button" onclick="showPage('pricing')">VIEW DETAILS</button>
+</div>
+
+<div class="card">
+<h3>MANUFACTURE</h3>
+<div class="price">$149</div>
+<p>Starting service fee</p>
+<button class="button" onclick="showPage('pricing')">VIEW DETAILS</button>
+</div>
+
+<div class="card">
+<h3>BUILD A BRAND</h3>
+<div class="price">$199</div>
+<p>Starting service fee</p>
+<button class="button" onclick="showPage('pricing')">VIEW DETAILS</button>
+</div>
+
+<div class="card">
+<h3>COMPLETE PACKAGE</h3>
+<div class="price">$399</div>
+<p>Starting service fee</p>
+<button class="button" onclick="showPage('pricing')">VIEW DETAILS</button>
+</div>
+
+</div>
+
+<p class="small">
+Prices are starting service fees. Final pricing depends on project scope and agreed deliverables.
+Manufacturer, sampling, materials, shipping, and other third-party expenses are separate.
+</p>
 </section>
 
-<section class="section" style="text-align:center;">
 
-<p style="letter-spacing:4px;font-size:12px;">
-THE OFFSCRIPT VISION
-</p>
+<section class="section creator">
 
-<h2>THE OFFSCRIPT SIGNATURE</h2>
-
-<p>
-Not made to follow. Designed to stand apart.
-</p>
-
-<p style="font-size:12px;letter-spacing:3px;font-weight:bold;">
-OUR VISION. OUR STYLE. OUR RULES.
-</p>
-
-<a href="#" onclick="showPage('create'); return false;"
-style="display:block;text-decoration:none;color:inherit;">
-
-<img
-src="offscript-hoodie.png"
-alt="OFFSCRIPT signature black hoodie"
-style="width:100%;max-width:700px;height:auto;margin:45px auto;display:block;border-radius:12px;cursor:pointer;box-shadow:0 15px 45px rgba(0,0,0,0.15);"
->
-
-</a>
-
-<h3 style="letter-spacing:3px;margin-top:25px;color:inherit;">
-THE SIGNATURE COLLECTION
-</h3>
-
-<p style="font-size:14px;max-width:500px;margin:15px auto;color:inherit;">
-A first look at the OFFSCRIPT vision.
-Unique concepts, bold details, and clothing
-designed to stand apart.
-</p>
-
-<p style="font-size:11px;letter-spacing:3px;color:inherit;">
-MORE DESIGNS COMING SOON
-</p>
-
-</section>
-
-<!-- MEET THE CREATOR -->
-
-<section class="section" style="text-align:center;">
-
-<p style="letter-spacing:4px;font-size:12px;font-weight:bold;">
-THE PERSON BEHIND THE VISION
-</p>
-
+<div>
 <h2>MEET THE CREATOR</h2>
 
-<img
-src="creator-photo.jpg"
-alt="OFFSCRIPT creator"
-style="width:100%;max-width:350px;height:auto;margin:30px auto;border-radius:12px;display:block;"
->
-
-<p style="max-width:650px;margin:20px auto;line-height:1.9;">
-
-I chose this photo from my high school years because it represents a time in my life when I truly began to understand something: anyone can accomplish anything they set their mind to.
-
-OFFSCRIPT was built around that belief.
-
-I wanted to create something that gives people the opportunity to take an idea they've been dreaming about and turn it into something real. You shouldn't need years of experience, a big budget, or connections to get started. You just need an idea and the willingness to pursue it.
-
-I know what it's like to have big dreams and not know where to begin. That's exactly why I wanted to create OFFSCRIPT.
-
-This is more than clothing. It's about creativity, opportunity, and reminding people that their ideas deserve a chance.
-
+<p>
+OFFSCRIPT was created around one simple belief: your circumstances should never
+decide how far your ideas can go.
 </p>
 
-<h3 style="letter-spacing:3px;margin-top:30px;">
-YOUR VISION. YOUR BRAND. YOUR RULES.
-</h3>
+<br>
+
+<p>
+Growing up, I realized that anyone should be able to pursue something they believe in.
+You don't have to have everything figured out, have connections, or know exactly where
+to begin. Sometimes you just need someone to help you take that first step.
+</p>
+
+<br>
+
+<p>
+That's the intention behind OFFSCRIPT: making the clothing development process
+more approachable for people who have ideas and want to turn them into something real.
+</p>
+</div>
+
+<div>
+<img src="creator-photo.jpg" alt="Meet the creator of OFFSCRIPT">
+</div>
 
 </section>
 
-</div><!-- CREATE -->
+
+<section class="section" style="text-align:center;">
+<h2>THE OFFSCRIPT SIGNATURE CONCEPT</h2>
+
+<p>
+A look at the creativity and direction behind OFFSCRIPT.
+</p>
+
+<img class="hoodie" src="offscript-hoodie.png" alt="OFFSCRIPT hoodie concept">
+
+<p class="small">
+Concept artwork shown for inspiration.
+</p>
+</section>
+
+</div>
+
+<!-- CREATE PAGE -->
 
 <div id="create" class="page">
 
-<section class="hero">
+<h2>CREATE YOUR PRODUCT</h2>
 
-<p style="letter-spacing:4px;font-size:12px;font-weight:bold;">
-OFFSCRIPT PROJECT DEVELOPMENT
+<p class="intro">
+Have an idea for a clothing piece? Tell us about it. OFFSCRIPT helps you organize
+your vision and prepare your concept for the next steps in development.
 </p>
 
-<h1>YOUR IDEA.<br>OUR NEXT MOVE.</h1>
+<form action="https://formsubmit.co/ashlynishere1.2@gmail.com" method="POST" enctype="multipart/form-data">
 
-<p>
-Every great clothing brand starts with an idea.
-
-Whether you have a finished design, a simple sketch,
-or just an idea in your head, OFFSCRIPT helps you
-explore the journey from concept to production.
-</p>
-
-<button class="button" onclick="document.getElementById('project-form').scrollIntoView({behavior:'smooth'});">
-START YOUR PROJECT →
-</button>
-
-</section>
-
-
-<section class="section">
-
-<h2>WHAT DO YOU WANT TO CREATE?</h2>
-
-<p>Every project is different. Choose the direction that best describes your vision.</p>
-
-<div class="cards">
-
-<div class="card">
-<h3>01. CUSTOM CLOTHING</h3>
-<p>
-Start with existing clothing and explore
-customization, graphics, logos, and unique details.
-</p>
-</div>
-
-<div class="card">
-<h3>02. ORIGINAL DESIGNS</h3>
-<p>
-Bring your own clothing concepts and
-explore turning your ideas into products.
-</p>
-</div>
-
-<div class="card">
-<h3>03. COMPLETE COLLECTIONS</h3>
-<p>
-Develop multiple clothing pieces that
-work together as one collection.
-</p>
-</div>
-
-</div>
-
-</section>
-
-
-<section class="section" id="project-form">
-
-<p style="letter-spacing:3px;font-size:12px;font-weight:bold;">
-YOUR PROJECT STARTS HERE
-</p>
-
-<h2>LET'S BUILD SOMETHING DIFFERENT.</h2>
-
-<p>
-Tell us about your vision. Provide as much
-information as possible so we can better
-understand your project.
-</p>
-
-<form class="form"
-action="https://formsubmit.co/ashlynishere1.2@gmail.com"
-method="POST"
-enctype="multipart/form-data">
-
-<input type="hidden" name="_subject" value="New OFFSCRIPT Project Inquiry">
+<input type="hidden" name="_subject" value="New OFFSCRIPT Project Request">
 <input type="hidden" name="_next" value="https://ashlynishere12-code.github.io/offscript-site/thank-you.html">
-<label>YOUR NAME *</label>
-<input type="text" name="name" placeholder="Full name" required>
 
-<label>EMAIL ADDRESS *</label>
-<input type="email" name="email" placeholder="Your email address" required>
+<label>Your Name</label>
+<input type="text" name="Name" required>
 
-<label>BRAND NAME</label>
-<input type="text" name="brand_name" placeholder="Your brand name (if applicable)">
+<label>Email Address</label>
+<input type="email" name="Email" required>
 
-<label>WHAT ARE YOU LOOKING TO DEVELOP? *</label>
+<label>Brand Name (if you have one)</label>
+<input type="text" name="Brand Name">
 
-<select name="project" required>
-<option value="">Select your project</option>
-<option>Custom Clothing</option>
-<option>Original Clothing Design</option>
-<option>Complete Clothing Collection</option>
-<option>Design Development Assistance</option>
-</select>
-
-HOW MUCH DESIGN ASSISTANCE DO YOU NEED?
-
-<select name="design_assistance">
+<label>What are you looking to create?</label>
+<select name="Project Type" required>
 <option value="">Select an option</option>
-<option>I already have a finished design</option>
-<option>I have a sketch or rough idea</option>
-<option>I need help developing my design</option>
-<option>I need help creating an entirely original concept</option>
-</select>
-<label>WHAT TYPE OF CLOTHING? *</label>
-
-<select name="clothing_type" required>
-<option value="">Choose clothing type</option>
-<option>T-Shirts</option>
-<option>Hoodies</option>
-<option>Sweatshirts</option>
-<option>Sweatpants</option>
-<option>Shorts</option>
-<option>Jackets</option>
-<option>Matching Sets</option>
-<option>Multiple Clothing Items</option>
-<option>Other</option>
+<option>New clothing design</option>
+<option>Improve an existing design</option>
+<option>Develop a clothing collection</option>
+<option>Not sure yet</option>
 </select>
 
+<label>What type of clothing?</label>
+<input type="text" name="Clothing Type" placeholder="Hoodie, T-shirt, leggings, etc.">
 
-<label>PREFERRED COLORS</label>
-<input type="text" name="colors" placeholder="Example: Black, orange, white">
+<label>Do you need help developing the design?</label>
+<select name="Design Assistance">
+<option>Yes</option>
+<option>No, I already have a design</option>
+<option>I'm not sure</option>
+</select>
 
+<label>Preferred Colors</label>
+<input type="text" name="Colors">
 
-<label>FABRIC OR MATERIAL PREFERENCES</label>
-<input type="text" name="fabric" placeholder="Cotton, fleece, polyester, etc.">
+<label>Preferred Fabric or Material</label>
+<input type="text" name="Fabric">
 
+<label>Sizes Needed</label>
+<input type="text" name="Sizes">
 
-<label>SIZE RANGE</label>
-<input type="text" name="sizes" placeholder="Example: XS–XXL">
-
-DO YOU ALREADY HAVE A MANUFACTURER?
-
-<select name="manufacturer">
-<option value="">Select an option</option>
-<option>Yes, I already have one</option>
+<label>Do you already have a manufacturer?</label>
+<select name="Manufacturer">
 <option>No, I need help finding one</option>
-<option>I'm currently researching options</option>
+<option>Yes</option>
+<option>I'm currently looking</option>
 </select>
 
-WHERE WOULD YOU PREFER YOUR CLOTHING TO BE MANUFACTURED?
+<label>Preferred Manufacturing Location</label>
+<input type="text" name="Manufacturing Location" placeholder="USA, overseas, no preference, etc.">
 
-<select name="manufacturing_location">
-<option value="">Select a preference</option>
-<option>United States</option>
-<option>International</option>
-<option>No preference</option>
-<option>Not sure yet</option>
+<label>Are you interested in ordering a sample first?</label>
+<select name="Sample">
+<option>Yes</option>
+<option>No</option>
+<option>I'm not sure</option>
 </select>
 
-WOULD YOU LIKE A SAMPLE BEFORE PRODUCTION?
+<label>Estimated Quantity</label>
+<input type="text" name="Quantity" placeholder="Example: 25, 50, 100">
 
-<select name="sample">
-<option value="">Select an option</option>
-<option>Yes, I want to review a sample first</option>
-<option>No, not at this time</option>
-<option>I would like to discuss my options</option>
-</select>
-<label>ESTIMATED ORDER QUANTITY</label>
+<label>Desired Timeline</label>
+<input type="text" name="Timeline" placeholder="When would you like to launch?">
 
-<select name="quantity">
-<option value="">Select estimated quantity</option>
-<option>1–10 pieces</option>
-<option>10–50 pieces</option>
-<option>50–100 pieces</option>
-<option>100–250 pieces</option>
-<option>250+ pieces</option>
-<option>Not sure yet</option>
-</select>
+<label>Estimated Budget</label>
+<input type="text" name="Budget">
 
-WHEN WOULD YOU LIKE TO BEGIN YOUR PROJECT?
+<label>Upload Design Inspiration (optional)</label>
+<input type="file" name="attachment">
 
-<select name="timeline">
-<option value="">Select your preferred timeline</option>
-<option>As soon as possible</option>
-<option>Within 1 month</option>
-<option>Within 2–3 months</option>
-<option>Within 3–6 months</option>
-<option>Just exploring ideas</option>
-</select>
-<label>ESTIMATED BUDGET</label>
+<label>Describe Your Vision</label>
+<textarea name="Vision" placeholder="Tell us what you imagine your product looking like..." required></textarea>
 
-<select name="budget">
-<option value="">Select estimated budget</option>
-<option>Under $250</option>
-<option>$250–$500</option>
-<option>$500–$1,000</option>
-<option>$1,000–$2,500</option>
-<option>$2,500+</option>
-<option>Not sure yet</option>
-</select>
+<label>Anything Else We Should Know?</label>
+<textarea name="Additional Details"></textarea>
 
+<button type="submit" class="button">SUBMIT PROJECT</button>
 
-<label>UPLOAD YOUR DESIGN OR INSPIRATION</label>
-
-<input type="file"
-name="attachment"
-accept="image/*,.pdf"
-multiple>
-
-<p style="font-size:12px;">
-Upload sketches, reference pictures, logos,
-or existing design concepts.
-</p>
-
-
-<label>TELL US ABOUT YOUR VISION *</label>
-
-<textarea
-name="description"
-placeholder="Describe your design, special details, logos, materials, colors, and anything else you envision..."
-required
-style="min-height:160px;"
-></textarea>
-
-
-<label>ANYTHING ELSE WE SHOULD KNOW?</label>
-
-<textarea
-name="additional_details"
-placeholder="Share additional ideas, questions, or project details..."
-></textarea>
-
-
-<button type="submit" class="button dark" style="width:100%;margin-top:20px;">
-SUBMIT YOUR PROJECT →
-</button>
-
-<p style="font-size:12px;text-align:center;margin-top:15px;">
-<p style="font-size:12px;text-align:center;margin-top:15px;line-height:1.8;">
-Submitting a project inquiry does not guarantee
-manufacturing availability, pricing, or production.
-All project details, costs, and next steps will be
-reviewed and discussed before any commitment.
-Submitting this form does not obligate you to place an order.
-</p>
+<p class="disclaimer">
+Submitting this form does not guarantee manufacturing approval or production.
+OFFSCRIPT will review your request and contact you regarding next steps, service pricing,
+and any applicable manufacturer costs. No work or third-party expenses will begin
+without your approval.
 </p>
 
 </form>
-
-</section>
-
-
-<section class="section">
-
-<h2>FROM IDEA TO PRODUCTION.</h2>
-
-<p>
-A clear process. Your vision at the center of every step.
-</p>
-
-<div class="cards">
-
-<div class="card">
-<h3>01. SUBMIT</h3>
-<p>
-Send us your design, inspiration,
-and project details.
-</p>
 </div>
 
-<div class="card">
-<h3>02. REVIEW</h3>
-<p>
-We'll review your vision and explore
-potential manufacturing options.
-</p>
-</div>
 
-<div class="card">
-<h3>03. DEVELOP</h3>
-<p>
-Explore sample development and
-review your design before production.
-</p>
-</div>
-
-<div class="card">
-<h3>04. PRODUCE</h3>
-<p>
-Once the sample and pricing are approved,
-we can move toward production.
-</p>
-</div>
-
-</div>
-
-</section>
-
-
-<section class="section">
-
-<h2>TRANSPARENT FROM THE START.</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>SAMPLE DEVELOPMENT</h3>
-<p>
-Sample costs depend on the design,
-materials, and development requirements.
-</p>
-</div>
-
-<div class="card">
-<h3>MANUFACTURING</h3>
-<p>
-Production pricing depends on clothing
-type, materials, complexity, and quantity.
-</p>
-</div>
-
-<div class="card">
-<h3>YOUR APPROVAL</h3>
-<p>
-Review your sample and receive pricing
-before deciding whether to proceed.
-</p>
-</div>
-
-</div>
-
-<p style="margin-top:25px;">
-<strong>Your idea deserves to be explored.</strong>
-There is no obligation to place an order
-when submitting an inquiry.
-</p>
-
-<button class="button dark"
-onclick="document.getElementById('project-form').scrollIntoView({behavior:'smooth'});">
-START YOUR PROJECT →
-</button>
-
-</section>
-
-</div>
-<!-- MANUFACTURE -->
+<!-- MANUFACTURE PAGE -->
 
 <div id="manufacture" class="page">
 
-<section class="hero">
-<h1>FROM DESIGN TO PRODUCTION.</h1>
-<p>
-Your vision deserves the opportunity to become something real.
-OFFSCRIPT helps connect clothing creators with manufacturing
-options to bring their designs to life.
-</p>
-</section>
+<h2>MANUFACTURING SUPPORT</h2>
 
-<section class="section">
-<h2>How Manufacturing Works</h2>
-
-<p>
-We help guide your project from the initial design
-to sample development and potential production.
+<p class="intro">
+Finding the right manufacturer can be one of the hardest parts of starting a clothing brand.
+OFFSCRIPT helps connect your project with potential production partners and coordinates
+communication throughout the process.
 </p>
 
 <div class="cards">
 
 <div class="card">
-<h3>01. FIND</h3>
+<h3>FIND OPTIONS</h3>
 <p>
-We explore manufacturing options based on your
-design, materials, budget, and production needs.
+We help identify potential manufacturing partners based on your product,
+quantity, budget, and project needs.
 </p>
 </div>
 
 <div class="card">
-<h3>02. DEVELOP</h3>
+<h3>COORDINATE</h3>
 <p>
-We coordinate the sample development process
-so you can see your design come to life.
+Your project information is organized and communicated to potential
+manufacturing partners for review.
 </p>
 </div>
 
 <div class="card">
-<h3>03. APPROVE</h3>
+<h3>KEEP YOU INFORMED</h3>
 <p>
-Review your sample, discuss adjustments,
-and approve the design before moving forward.
-</p>
-</div>
-
-<div class="card">
-<h3>04. PRODUCE</h3>
-<p>
-Once everything is approved, we help coordinate
-your production order with the manufacturer.
+We help keep communication organized so you understand quotes,
+samples, timelines, and production updates.
 </p>
 </div>
 
 </div>
-</section>
-<section class="section">
-<h2>YOUR PROJECT. YOUR APPROVAL.</h2>
-<p>
-OFFSCRIPT coordinates the development process
-between you and potential manufacturing partners.
-You remain involved in the important decisions
-throughout your project.
-</p>
-<div class="cards">
-<div class="card">
-<h3>MANUFACTURER MATCHING</h3>
-<p>
-We research potential manufacturing partners
-based on your clothing design, materials,
-budget, and production requirements.
-</p>
-</div>
-<div class="card">
-<h3>SAMPLE REVIEW</h3>
-<p>
-Explore sample development and review
-your garment before deciding whether
-to move forward.
-</p>
-</div>
-<div class="card">
-<h3>NO SURPRISES</h3>
-<p>
-Review available pricing, production
-details, and expectations before
-approving an order.
-</p>
-</div>
-</div>
-</section>
-<section class="section">
-<h2>What Does Manufacturing Cost?</h2>
 
-<p>
-Every project is different. Pricing depends on
-your design, materials, quantity, and manufacturing
-requirements. You'll have the opportunity to review
-pricing before committing to production.
-</p>
-</section>
+<h2 style="margin-top:50px;">MANUFACTURING INQUIRY</h2>
 
-<section class="section">
-<h2>Request Manufacturing</h2>
-
-<p>
-Ready to take the next step? Tell us about your
-project so we can explore the possibilities.
+<p class="intro">
+Already have a product idea and need help with production? Tell us a little about your needs.
 </p>
 
-<form class="form"
-action="https://formsubmit.co/ashlynishere1.2@gmail.com"
-method="POST"
-enctype="multipart/form-data">
+<form action="https://formsubmit.co/ashlynishere1.2@gmail.com" method="POST">
 
-<input type="hidden" name="_subject" value="OFFSCRIPT Manufacturing Request">
+<input type="hidden" name="_subject" value="New OFFSCRIPT Manufacturing Inquiry">
+<input type="hidden" name="_next" value="https://ashlynishere12-code.github.io/offscript-site/thank-you.html">
 
-<input type="text" name="name" placeholder="Your name" required>
+<label>Your Name</label>
+<input type="text" name="Name" required>
 
-<input type="email" name="email" placeholder="Your email" required>
+<label>Email Address</label>
+<input type="email" name="Email" required>
 
-<select name="clothing" required>
-<option value="">Select clothing type</option>
-<option>Hoodies</option>
-<option>T-Shirts</option>
-<option>Pants</option>
-<option>Jackets</option>
-<option>Shorts</option>
-<option>Other</option>
-</select>
+<label>Brand Name</label>
+<input type="text" name="Brand Name">
 
-<input type="number" name="quantity" placeholder="How many pieces?" min="1" required>
-WHERE WOULD YOU PREFER YOUR CLOTHING TO BE MANUFACTURED?
+<label>What product do you need manufactured?</label>
+<input type="text" name="Product Type" required>
 
-<select name="manufacturing_location">
-<option value="">Select preference</option>
-<option>United States</option>
-<option>International</option>
-<option>No preference</option>
-<option>Not sure yet</option>
-</select>
+<label>Estimated Quantity</label>
+<input type="text" name="Quantity">
 
-DO YOU NEED A SAMPLE BEFORE PRODUCTION?
+<label>Preferred Manufacturing Location</label>
+<input type="text" name="Location">
 
-<select name="sample_preference">
-<option value="">Select an option</option>
-<option>Yes, I want to review a sample</option>
+<label>Do you have a completed design?</label>
+<select name="Design Status">
+<option>Yes</option>
 <option>No</option>
-<option>I'd like to discuss my options</option>
+<option>Still developing it</option>
 </select>
 
-ESTIMATED MANUFACTURING BUDGET
+<label>Estimated Budget</label>
+<input type="text" name="Budget">
 
-<select name="manufacturing_budget">
-<option value="">Select your budget</option>
-<option>Under $250</option>
-<option>$250–$500</option>
-<option>$500–$1,000</option>
-<option>$1,000–$2,500</option>
-<option>$2,500+</option>
-<option>Not sure yet</option>
-</select>
-<select name="material">
-<option value="">Preferred material</option>
-<option>Cotton</option>
-<option>Polyester</option>
-<option>Cotton blend</option>
-<option>Not sure yet</option>
-</select>
+<label>Additional Information</label>
+<textarea name="Details" required></textarea>
 
-<label>Upload your design:</label>
-<input type="file" name="attachment" accept="image/*,.pdf">
+<button type="submit" class="button">SEND INQUIRY</button>
 
-<textarea name="details" placeholder="Tell us more about your project, budget, or ideas..."></textarea>
-
-<button class="button dark" type="submit">
-REQUEST A QUOTE →
-</button>
+<p class="disclaimer">
+OFFSCRIPT is a clothing development and coordination service, not the manufacturer.
+Manufacturing approval, production costs, sample fees, shipping, and timelines are
+determined by the manufacturing partner. Submitting this form does not guarantee
+production or a manufacturing agreement.
+</p>
 
 </form>
-<p style="font-size:12px;text-align:center;margin-top:15px;line-height:1.8;">
-Submitting a manufacturing request does not guarantee
-manufacturer availability, sample approval, pricing,
-or production. All options and costs will be discussed
-before you decide whether to proceed.
-</p> 
-<div style="margin-top:60px;">
-<h2>WHAT HAPPENS NEXT?</h2>
-<p>Here's what to expect after submitting your manufacturing request.</p>
-<div class="cards">
-<div class="card">
-<h3>01. REQUEST RECEIVED</h3>
-<p>We'll review your project details and understand your manufacturing needs.</p>
-</div>
-<div class="card">
-<h3>02. RESEARCH</h3>
-<p>We'll explore potential manufacturing partners that may fit your project.</p>
-</div>
-<div class="card">
-<h3>03. SAMPLE & PRICING</h3>
-<p>We'll discuss sample development, production options, and available pricing.</p>
-</div>
-<div class="card">
-<h3>04. YOUR DECISION</h3>
-<p>Review the details and decide whether you'd like to move forward.</p>
-</div>
-</div>
-</div> 
-<div style="margin-top:35px;padding:25px;border:1px solid #ddd;border-radius:8px;">
-<h3>IMPORTANT TO KNOW</h3>
-<p style="font-size:13px;line-height:1.8;">
-OFFSCRIPT is a clothing development and manufacturing coordination service. We do not operate our own manufacturing facility. Manufacturing options, sample availability, pricing, timelines, and production approvals depend on independent manufacturing partners. All costs and details will be discussed before you decide to proceed.
-</p>
-</div> 
-</section>
 
 </div>
-<!-- BRAND -->
+
+
+<!-- BUILD A BRAND PAGE -->
 
 <div id="brand" class="page">
 
-<section class="hero">
+<h2>BUILD A BRAND</h2>
 
-<p style="letter-spacing:4px;font-size:12px;font-weight:bold;">
-OFFSCRIPT BRAND DEVELOPMENT
-</p>
-
-<h1>BUILD SOMETHING<br>THAT'S YOURS.</h1>
-
-<p>
-A clothing brand is more than a logo.
-It's an identity, a message, and an experience.
-
-OFFSCRIPT helps you explore the details
-that turn your vision into a brand you
-can proudly call your own.
-</p>
-
-<button class="button" onclick="document.getElementById('brand-services').scrollIntoView({behavior:'smooth'});">
-EXPLORE BRAND DEVELOPMENT →
-</button>
-
-</section>
-
-
-<section class="section" id="brand-services">
-
-<h2>BUILD YOUR BRAND.</h2>
-
-<p>
-From your first concept to your official launch,
-we help you explore the details that make your
-clothing brand unique.
+<p class="intro">
+A clothing brand is more than the products it sells. It's the identity, experience,
+and message behind every piece. OFFSCRIPT can help you build the foundation.
 </p>
 
 <div class="cards">
 
 <div class="card">
-<h3>01. BRAND IDENTITY</h3>
+<h3>BRAND IDENTITY</h3>
 <p>
-Explore brand names, logos, typography,
-color palettes, and a visual identity
-that represents your vision.
+Develop your brand direction, visual style, colors, and overall identity.
 </p>
 </div>
 
 <div class="card">
-<h3>02. LABELS & TAGS</h3>
+<h3>LABELS & PACKAGING</h3>
 <p>
-Explore custom neck labels, size tags,
-hang tags, and branded clothing details.
+Explore custom labels, tags, packaging ideas, and details that make your
+products feel complete.
 </p>
 </div>
 
 <div class="card">
-<h3>03. PACKAGING</h3>
+<h3>WEBSITE DIRECTION</h3>
 <p>
-Develop packaging ideas, branded
-shipping materials, and professional
-product presentation.
+Plan the structure and presentation of your online clothing brand.
 </p>
 </div>
 
 <div class="card">
-<h3>04. WEBSITE DEVELOPMENT</h3>
+<h3>MARKETING DIRECTION</h3>
 <p>
-Explore website layouts, brand
-presentation, and ways to showcase
-your clothing online.
+Develop ideas for promoting your brand, reaching customers, and building
+an audience.
+</p>
+</div>
+
+</div>
+
+<div class="section">
+<h2>LET'S BUILD YOUR BRAND.</h2>
+
+<p>
+Whether you're starting from scratch or improving something you've already created,
+we can discuss what support your brand needs.
+</p>
+
+<button class="button" onclick="showPage('create')">START YOUR PROJECT</button>
+<button class="button" onclick="showPage('contact')">CONTACT OFFSCRIPT</button>
+</div>
+
+</div>
+
+
+<!-- PRICING PAGE -->
+
+<div id="pricing" class="page">
+
+<h2>OFFSCRIPT SERVICES & PRICING</h2>
+
+<p class="intro">
+Our service fees are designed to give new clothing brands a starting point.
+Every project is different, so final pricing and deliverables will be confirmed
+with you before any paid work begins.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>CREATE</h3>
+
+<div class="price">$99</div>
+
+<p><strong>Starting service fee</strong></p>
+
+<hr>
+
+<p>
+• Initial project review<br>
+• Clothing concept discussion<br>
+• Design direction and planning<br>
+• Product development coordination<br>
+• Guidance on next steps
+</p>
+
+<button class="button" onclick="showPage('create')">GET STARTED</button>
+</div>
+
+
+<div class="card">
+<h3>MANUFACTURE</h3>
+
+<div class="price">$149</div>
+
+<p><strong>Starting service fee</strong></p>
+
+<hr>
+
+<p>
+• Manufacturing needs review<br>
+• Potential manufacturer research<br>
+• Project information organization<br>
+• Manufacturer communication coordination<br>
+• Quote and production coordination
+</p>
+
+<button class="button" onclick="showPage('manufacture')">GET STARTED</button>
+</div>
+
+
+<div class="card">
+<h3>BUILD A BRAND</h3>
+
+<div class="price">$199</div>
+
+<p><strong>Starting service fee</strong></p>
+
+<hr>
+
+<p>
+• Brand direction planning<br>
+• Identity development guidance<br>
+• Label and packaging planning<br>
+• Website direction<br>
+• Marketing ideas and guidance
+</p>
+
+<button class="button" onclick="showPage('brand')">GET STARTED</button>
+</div>
+
+
+<div class="card">
+<h3>COMPLETE PACKAGE</h3>
+
+<div class="price">$399</div>
+
+<p><strong>Starting service fee</strong></p>
+
+<hr>
+
+<p>
+• Create service support<br>
+• Manufacturing coordination<br>
+• Brand development guidance<br>
+• Organized project planning<br>
+• Combined service support
+</p>
+
+<button class="button" onclick="showPage('create')">GET STARTED</button>
+</div>
+
+</div>
+
+
+<section class="section">
+
+<h2>HOW PAYMENT WORKS</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>1. SUBMIT YOUR PROJECT</h3>
+<p>
+Tell us what you want to create and what kind of support you're looking for.
 </p>
 </div>
 
 <div class="card">
-<h3>05. SOCIAL MEDIA</h3>
+<h3>2. RECEIVE YOUR QUOTE</h3>
 <p>
-Develop content ideas, promotional
-strategies, and a consistent brand
-presence across social platforms.
+We'll review your project and provide the service fee, scope of work,
+and any additional costs that may apply.
 </p>
 </div>
 
 <div class="card">
-<h3>06. BRAND LAUNCH</h3>
+<h3>3. APPROVE & PAY</h3>
 <p>
-Explore launch preparation, product
-presentation, and ways to introduce
-your brand to the world.
+Once you approve the written quote and service agreement, payment
+will be arranged before paid work begins.
+</p>
+</div>
+
+<div class="card">
+<h3>4. BEGIN DEVELOPMENT</h3>
+<p>
+After payment and agreement, we'll begin the services outlined
+in your project agreement.
 </p>
 </div>
 
@@ -1159,95 +823,325 @@ your brand to the world.
 
 <section class="section">
 
-<h2>YOU DON'T HAVE TO FIGURE IT ALL OUT.</h2>
+<h2>IMPORTANT PRICING INFORMATION</h2>
 
 <p>
-Maybe you have a name but no logo.
-Maybe you have a logo but no clothing.
-Maybe you have absolutely nothing
-except an idea.
-
-Wherever you are in your journey,
-OFFSCRIPT is here to help you explore
-your next steps.
+The prices listed above are starting OFFSCRIPT service fees. They do not include
+manufacturer charges or third-party expenses.
 </p>
 
-</section>
-
-
-<section class="section">
-
-<h2>YOUR VISION. YOUR BRAND. YOUR RULES.</h2>
+<br>
 
 <p>
-Tell us what you're dreaming of building.
-We'll review your ideas and explore
-how OFFSCRIPT can help.
+Additional expenses may include pattern development, grading, samples, materials,
+garment production, labels, packaging, shipping, and other services provided by
+outside companies.
 </p>
 
-<button class="button dark"
-onclick="showPage('contact')">
-START BUILDING YOUR BRAND →
-</button>
+<br>
+
+<p>
+Those expenses will be quoted separately when applicable. You will have the
+opportunity to review and approve costs before moving forward.
+</p>
+
+<br>
+
+<p>
+The exact work included in each service, revisions, timeline, and payment terms
+will be confirmed in writing before payment is requested.
+</p>
 
 </section>
 
 </div>
-<!-- CONTACT -->
+
+<!-- HOW IT WORKS PAGE -->
+
+<div id="process" class="page">
+
+<h2>HOW OFFSCRIPT WORKS</h2>
+
+<p class="intro">
+Starting a clothing brand can feel overwhelming. OFFSCRIPT helps break the process
+into manageable steps so you can focus on bringing your vision to life.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>01. SHARE YOUR IDEA</h3>
+<p>
+Submit a project request and tell us about your clothing concept,
+your goals, and the support you need.
+</p>
+</div>
+
+<div class="card">
+<h3>02. REVIEW YOUR PROJECT</h3>
+<p>
+We'll review your information and determine what services may be
+a good fit for your project.
+</p>
+</div>
+
+<div class="card">
+<h3>03. RECEIVE YOUR QUOTE</h3>
+<p>
+You'll receive information about service fees, possible additional
+expenses, deliverables, and estimated timelines.
+</p>
+</div>
+
+<div class="card">
+<h3>04. APPROVE & GET STARTED</h3>
+<p>
+After you approve the written agreement and payment arrangements,
+we can begin the agreed-upon work.
+</p>
+</div>
+
+<div class="card">
+<h3>05. MOVE YOUR BRAND FORWARD</h3>
+<p>
+We'll work through the agreed steps and keep communication organized
+as your project progresses.
+</p>
+</div>
+
+</div>
+
+<div class="section">
+<h2>YOUR IDEA DESERVES A STARTING POINT.</h2>
+<button class="button" onclick="showPage('create')">START YOUR PROJECT</button>
+</div>
+
+</div>
+
+
+<!-- PORTFOLIO PAGE -->
+
+<div id="portfolio" class="page">
+
+<h2>THE OFFSCRIPT PORTFOLIO</h2>
+
+<p class="intro">
+A look at creative direction, concepts, and the possibilities behind clothing development.
+</p>
+
+<div class="card" style="text-align:center;">
+
+<h3>OFFSCRIPT SIGNATURE HOODIE CONCEPT</h3>
+
+<img class="hoodie" src="offscript-hoodie.png" alt="OFFSCRIPT hoodie concept">
+
+<p>
+This concept represents the creative direction and attention to detail
+that inspire OFFSCRIPT.
+</p>
+
+<p class="small">
+This is an OFFSCRIPT concept design, not a completed customer project
+or a representation of a manufactured product.
+</p>
+
+</div>
+
+<div class="section">
+<h2>HAVE AN IDEA OF YOUR OWN?</h2>
+
+<p>
+Your project could be the next concept we help bring to life.
+</p>
+
+<button class="button" onclick="showPage('create')">SUBMIT YOUR IDEA</button>
+</div>
+
+</div>
+
+
+<!-- FAQ PAGE -->
+
+<div id="faq" class="page">
+
+<h2>FREQUENTLY ASKED QUESTIONS</h2>
+
+<div class="section">
+
+<div class="card">
+<h3>Do I need to already own a clothing brand?</h3>
+<p>
+No. OFFSCRIPT is designed to help aspiring clothing brand owners,
+including people who are starting with just an idea.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>Does OFFSCRIPT manufacture the clothing?</h3>
+<p>
+OFFSCRIPT is a clothing development and brand-support service.
+We help coordinate with potential manufacturing partners.
+The actual manufacturing work is completed by the selected manufacturer.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>Do I have to have a completed design?</h3>
+<p>
+No. You can submit an early idea and explain what you're imagining.
+We'll review your needs and discuss what development support may be available.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>Are manufacturer costs included in your prices?</h3>
+<p>
+No. OFFSCRIPT service fees are separate from manufacturer expenses.
+Samples, patterns, production, materials, shipping, and other outside
+services may have additional costs.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>Do I have to pay immediately after submitting a form?</h3>
+<p>
+No. Submitting a form is only an inquiry. We'll review your project,
+discuss the scope, and provide a written quote before requesting payment.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>Can I order a sample before placing a larger order?</h3>
+<p>
+Sample availability depends on the manufacturer and the type of product.
+We'll help communicate your sample request and any applicable costs.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>How long does the process take?</h3>
+<p>
+Timelines depend on the complexity of your project, design development,
+manufacturer availability, sample revisions, and production requirements.
+An estimated timeline will be discussed during your project review.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>How do I get started?</h3>
+<p>
+Visit the CREATE page and submit your project information.
+We'll review your request and contact you about the next steps.
+</p>
+
+<button class="button" onclick="showPage('create')">GET STARTED</button>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CONTACT PAGE -->
 
 <div id="contact" class="page">
-<section class="hero">
-<h1>LET'S MAKE IT REAL.</h1>
-<p>
-Have an idea? Want to start a clothing brand?
-Tell us what you're working on.
+
+<h2>CONTACT OFFSCRIPT</h2>
+
+<p class="intro">
+Have a question, need more information, or want to discuss an idea?
+Send us a message below.
 </p>
-</section>
-<section class="section">
-<h2>Start a conversation.</h2>
-<p>
-Tell us a little about your project and what
-you're hoping to create.
-</p>
-<form class="form" action="https://formsubmit.co/ashlynishere1.2@gmail.com" method="POST">
+
+<form action="https://formsubmit.co/ashlynishere1.2@gmail.com" method="POST">
+
 <input type="hidden" name="_subject" value="New OFFSCRIPT Customer Inquiry">
- <input type="hidden" name="_next" value="https://ashlynishere12-code.github.io/offscript-site/thank-you.html"> 
-<input type="text" name="name" placeholder="Your name" required>
-<input type="email" name="email" placeholder="Your email" required>
-<select name="service" required>
-<option value="">What are you interested in?</option>
-<option>Custom Clothing</option>
-<option>Original Designs</option>
-<option>Manufacturing</option>
-<option>Building a Clothing Brand</option>
+<input type="hidden" name="_next" value="https://ashlynishere12-code.github.io/offscript-site/thank-you.html">
+
+<label>Your Name</label>
+<input type="text" name="Name" required>
+
+<label>Email Address</label>
+<input type="email" name="Email" required>
+
+<label>What is your inquiry about?</label>
+<select name="Inquiry Type" required>
+<option value="">Select an option</option>
+<option>General question</option>
+<option>CREATE services</option>
+<option>MANUFACTURE services</option>
+<option>BUILD A BRAND services</option>
+<option>Pricing</option>
+<option>Other</option>
 </select>
-<textarea name="message" placeholder="Tell us about your idea..." required></textarea>
-<button class="button dark" type="submit">SEND INQUIRY →</button>
+
+<label>Your Message</label>
+<textarea name="Message" required></textarea>
+
+<button type="submit" class="button">SEND MESSAGE</button>
+
+<p class="disclaimer">
+Submitting this form does not create a service agreement or require payment.
+OFFSCRIPT will review your inquiry and respond using the email address provided.
+</p>
+
 </form>
-<p style="font-size:12px;text-align:center;margin-top:15px;line-height:1.8;">
-Submitting a contact inquiry does not create a
-service agreement or guarantee service availability.
-We'll review your message and reach out to discuss
-potential next steps.
-</p> 
-</section>
+
 </div>
+
+
+<!-- FOOTER -->
+
 <footer>
-<div class="logo">OFFSCRIPT.</div>
-<p>YOUR IDEAS. OUR INDUSTRY.</p>
-<p>© 2026 OFFSCRIPT. ALL RIGHTS RESERVED.</p>
+
+<p style="font-size:22px;letter-spacing:4px;font-weight:bold;">
+OFFSCRIPT
+</p>
+
+<p>YOUR IDEAS. YOUR BRAND. YOUR NEXT MOVE.</p>
+
+<p>Clothing Development | Manufacturing Coordination | Brand Support</p>
+
+<p style="margin-top:15px;">
+© 2026 OFFSCRIPT. All rights reserved.
+</p>
+
 </footer>
 
+
+<!-- JAVASCRIPT -->
+
 <script>
+
 function showPage(pageName){
+
 document.querySelectorAll('.page').forEach(function(page){
 page.classList.remove('active');
 });
 
 document.getElementById(pageName).classList.add('active');
 
-window.scrollTo({top:0,behavior:'smooth'});
+window.scrollTo({
+top:0,
+behavior:'smooth'
+});
+
 }
+
 </script>
 
 </body>
